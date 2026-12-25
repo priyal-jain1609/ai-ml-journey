@@ -23,3 +23,40 @@ Journey Started: 24 Dec 2026
 - INNER JOIN vs LEFT JOIN
 - HAVING to filter after grouping
 - Subquery to find highest salary
+
+
+Git Branching and Linux Basics
+
+- Created feature branch, pushed, raised Pull Request, merged into main
+- Linux commands in Git Bash: pwd, ls, ls -la, mkdir, cd, touch, echo, cat
+
+
+### Git commands used
+- git status - check current branch and uncommitted changes
+- git branch - list all branches (* marks current branch)
+- git checkout -b feature/day6-linux-notes - create a new branch and switch to it
+- git branch -m feature/day6-linux-notes - rename current branch
+- git add . - stage all changed files for commit
+- git commit -m "message" - save staged changes with a message
+- git push -u origin feature/day6-linux-notes - push new branch to GitHub first time
+- git push - push commits to GitHub (after first push)
+- git checkout main - switch back to main branch
+- git pull - download latest changes from GitHub
+- git branch -d feature/day6-linux-notes - delete merged local branch
+
+### Pull Request workflow
+- Create branch -> commit -> push branch -> create Pull Request on GitHub
+- Merge Pull Request into main -> delete branch on GitHub
+- Locally: checkout main -> pull -> delete local branch
+
+### Linux commands used (Git Bash)
+- pwd - print working directory (where am I)
+- ls - list files in current folder
+- ls -la - list all files including hidden, with details
+- mkdir day6-practice - create a new folder
+- cd day6-practice - go inside a folder
+- cd .. - go one folder up
+- touch notes.txt - create an empty file
+- echo "text" > notes.txt - write text into a file
+- cat notes.txt - display file content
+
