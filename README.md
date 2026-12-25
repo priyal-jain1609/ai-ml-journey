@@ -60,3 +60,7 @@ Git Branching and Linux Basics
 - echo "text" > notes.txt - write text into a file
 - cat notes.txt - display file content
 
+Revision
+- Rebuilt OOP Employee class, pandas fillna + groupby, SQL JOIN query from memory
+- All outputs correct without looking at old files
+
