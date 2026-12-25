@@ -17,3 +17,9 @@ Journey Started: 24 Dec 2026
 - Cleaned missing values with fillna and median
 - Groupby department average salary, sort_values
 - Saved cleaned data to employees_clean.csv
+
+- Created SQLite database with employees and departments tables
+- SELECT, WHERE, ORDER BY, GROUP BY
+- INNER JOIN vs LEFT JOIN
+- HAVING to filter after grouping
+- Subquery to find highest salary
