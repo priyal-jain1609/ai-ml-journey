@@ -73,3 +73,13 @@ Modules, venv, pip, requirements.txt
 - Recreate setup anywhere: pip install -r requirements.txt
 - Module: helpers.py functions imported in Day8_modules.py using from helpers import ...
 - Added .venv/ and __pycache__/ to .gitignore
+
+
+Files, JSON, requests, exceptions, logging
+- Called REST API using requests.get(url, timeout=10)
+- Status code 200 means success, 404 means not found
+- response.json() converts JSON into Python list/dictionary
+- Extracted nested fields: user["address"]["city"]
+- Saved data to users.csv using pandas and users.json using json.dump
+- Used try/except to handle API errors without crashing
+- Used logging for INFO and ERROR messages with time
