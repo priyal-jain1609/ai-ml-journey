@@ -83,3 +83,13 @@ Files, JSON, requests, exceptions, logging
 - Saved data to users.csv using pandas and users.json using json.dump
 - Used try/except to handle API errors without crashing
 - Used logging for INFO and ERROR messages with time
+
+NumPy and pandas deeper
+- NumPy array: `np.array([...])`, shape, mean, max, min
+- Vectorisation: `salaries + 5000` applies to all values without loop
+- Boolean filtering: `salaries[salaries > 70000]`
+- 2D array shape (3, 3): rows are people, columns are features
+- `data[:, 1]` selects all rows, salary column
+- pandas merge is like SQL JOIN: `pd.merge(employees, departments, on="dept_id", how="left")`
+- `apply` with `lambda` creates new column using a rule
+
