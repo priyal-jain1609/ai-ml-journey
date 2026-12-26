@@ -64,3 +64,12 @@ Revision
 - Rebuilt OOP Employee class, pandas fillna + groupby, SQL JOIN query from memory
 - All outputs correct without looking at old files
 
+# Day 3
+Modules, venv, pip, requirements.txt
+- Created virtual environment: python -m venv .venv
+- Activated it: .\.venv\Scripts\Activate.ps1
+- Installed libraries inside venv: pip install pandas requests
+- Saved exact versions: pip freeze > requirements.txt
+- Recreate setup anywhere: pip install -r requirements.txt
+- Module: helpers.py functions imported in Day8_modules.py using from helpers import ...
+- Added .venv/ and __pycache__/ to .gitignore
