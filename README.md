@@ -93,3 +93,9 @@ NumPy and pandas deeper
 - pandas merge is like SQL JOIN: `pd.merge(employees, departments, on="dept_id", how="left")`
 - `apply` with `lambda` creates new column using a rule
 
+SQL deeper
+- Subquery: query inside query, e.g. salary greater than average salary
+- CTE: WITH dept_avg AS (...) creates named temporary result, makes long SQL readable
+- Window function: RANK() OVER (PARTITION BY dept_id ORDER BY salary DESC) ranks employees inside department
+- GROUP BY combines rows, window function keeps all rows and adds rank column
+

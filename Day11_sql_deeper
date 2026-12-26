@@ -1,0 +1,53 @@
+
+# 1. *Subquery* = query inside query.
+# 2. *CTE* = temporary named table made with WITH.
+# 3. *Window function* = rank/calculation on rows without removing rows.
+
+import sqlite3
+
+conn = sqlite3.connect("company.db")
+cursor = conn.cursor()
+
+print("Employees above average salary:")
+cursor.execute("""
+    SELECT name, salary
+    FROM employees
+    WHERE salary > (SELECT AVG(salary) FROM employees)
+    ORDER BY salary DESC
+""")
+for row in cursor.fetchall():
+    print(row)
+
+print("\nDepartment average using CTE:")
+cursor.execute("""
+    WITH dept_avg AS (
+        SELECT dept_id, AVG(salary) AS avg_salary
+        FROM employees
+        GROUP BY dept_id
+    )
+    SELECT d.dept_name, dept_avg.avg_salary
+    FROM dept_avg
+    JOIN departments d ON dept_avg.dept_id = d.dept_id
+""")
+for row in cursor.fetchall():
+    print(row)
+
+
+print("\nSalary rank inside department:")
+cursor.execute("""
+    SELECT
+        e.name,
+        d.dept_name,
+        e.salary,
+        RANK() OVER (
+            PARTITION BY e.dept_id
+            ORDER BY e.salary DESC
+        ) AS salary_rank
+    FROM employees e
+    JOIN departments d ON e.dept_id = d.dept_id
+    ORDER BY d.dept_name, salary_rank
+""")
+for row in cursor.fetchall():
+    print(row)
+
+conn.close()
