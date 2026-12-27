@@ -99,3 +99,12 @@ SQL deeper
 - Window function: RANK() OVER (PARTITION BY dept_id ORDER BY salary DESC) ranks employees inside department
 - GROUP BY combines rows, window function keeps all rows and adds rank column
 
+# Day4
+
+SQL indexes, keys, normalisation
+- Primary key: unique ID for each row, e.g. emp_id
+- Foreign key: column connecting to another table, e.g. dept_id
+- Index: shortcut to directly find required rows without checking every row
+- Normalisation: split data into proper tables to avoid repeated data
+- EXPLAIN QUERY PLAN shows SEARCH USING INDEX
+
