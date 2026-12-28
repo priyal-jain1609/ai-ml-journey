@@ -138,3 +138,9 @@ pandas pivot and datetime
 - fill_value=0 fills empty boxes with 0
 - pd.to_datetime converts text date to real date
 - .dt.year and .dt.month take year and month from date
+
+SQL practice
+- GROUP BY city with COUNT and AVG salary
+- Highest salary per department using JOIN and subquery
+- LEFT JOIN keeps all rows of left table
+- COALESCE changes None to 0
