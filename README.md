@@ -155,3 +155,9 @@ ML basics
 - Regression predicts number, classification predicts category
 - model.fit learns from old data, model.predict gives prediction on new data
 - First model: LinearRegression, study hours to marks
+
+Train test split
+- Train data: model learns from it
+- Test data: unseen data to check model
+- test_size=0.2 means 20 percent test data
+- random_state makes split same every run
