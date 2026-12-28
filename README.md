@@ -132,3 +132,9 @@ OOP inheritance and polymorphism
 - Polymorphism: same method name, different work in different class
 - Method overriding: child changes parent method
 - _init_ has double underscore on both sides
+
+pandas pivot and datetime
+- pivot_table: index rows, columns columns, values average/sum
+- fill_value=0 fills empty boxes with 0
+- pd.to_datetime converts text date to real date
+- .dt.year and .dt.month take year and month from date
