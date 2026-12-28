@@ -108,3 +108,12 @@ SQL indexes, keys, normalisation
 - Normalisation: split data into proper tables to avoid repeated data
 - EXPLAIN QUERY PLAN shows SEARCH USING INDEX
 
+# Project API DATA PIPELINE
+
+# day 5
+
+Python deeper
+- Removed duplicates with dict.fromkeys and set
+- Cleaned text with strip, lower, replace and split
+- Counted words with dictionary and get
+- Sorted dictionary by value using items and lambda
