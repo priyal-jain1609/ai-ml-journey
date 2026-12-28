@@ -117,3 +117,11 @@ Python deeper
 - Cleaned text with strip, lower, replace and split
 - Counted words with dictionary and get
 - Sorted dictionary by value using items and lambda
+
+Functions deeper
+- *args takes many values as a tuple
+- **kwargs takes name=value pairs as a dictionary
+- lambda is a small one-line function
+- map applies same work to every item
+- filter keeps items where condition is True
+- List comprehension makes a list in one line
