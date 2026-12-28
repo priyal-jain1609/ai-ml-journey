@@ -144,3 +144,7 @@ SQL practice
 - Highest salary per department using JOIN and subquery
 - LEFT JOIN keeps all rows of left table
 - COALESCE changes None to 0
+
+Git and Linux revision
+- Branch, commit, push, Pull Request, merge
+- Linux: pwd, ls, ls -la, mkdir, cd, echo, cat
