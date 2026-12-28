@@ -125,3 +125,10 @@ Functions deeper
 - map applies same work to every item
 - filter keeps items where condition is True
 - List comprehension makes a list in one line
+
+OOP inheritance and polymorphism
+- Inheritance: child class takes parent class code
+- super()._init_ calls parent constructor
+- Polymorphism: same method name, different work in different class
+- Method overriding: child changes parent method
+- _init_ has double underscore on both sides

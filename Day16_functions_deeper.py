@@ -1,3 +1,4 @@
+# *args tuple, **kwargs dictionary, lambda chhota function, map har item par kaam, filter condition wale rakhta hai.
 def total_marks(*marks):
     print(marks)
     return sum(marks)
