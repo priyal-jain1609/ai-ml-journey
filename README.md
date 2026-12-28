@@ -161,3 +161,8 @@ Train test split
 - Test data: unseen data to check model
 - test_size=0.2 means 20 percent test data
 - random_state makes split same every run
+
+Regression metrics
+- MAE: average error, smaller is better
+- RMSE: error with more penalty for big errors, smaller is better
+- R2: how much pattern model understood, close to 1 is better
