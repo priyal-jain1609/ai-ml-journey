@@ -171,3 +171,9 @@ Classification
 - Classification predicts category, regression predicts number
 - LogisticRegression is a classification model
 - Accuracy: how many predictions are correct
+
+Day 26 - Precision and recall
+- Precision: predicted 1 me se sach me kitne 1 the
+- Recall: sach me 1 walo me se model ne kitne pakde
+- Confusion matrix shows all types of mistakes
+- Churn me recall zyada important hai
