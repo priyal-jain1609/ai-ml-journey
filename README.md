@@ -166,3 +166,8 @@ Regression metrics
 - MAE: average error, smaller is better
 - RMSE: error with more penalty for big errors, smaller is better
 - R2: how much pattern model understood, close to 1 is better
+
+Classification
+- Classification predicts category, regression predicts number
+- LogisticRegression is a classification model
+- Accuracy: how many predictions are correct
