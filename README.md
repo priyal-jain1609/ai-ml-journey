@@ -148,3 +148,10 @@ SQL practice
 Git and Linux revision
 - Branch, commit, push, Pull Request, merge
 - Linux: pwd, ls, ls -la, mkdir, cd, echo, cat
+
+-----------------------------------------------------------------------------------------------
+ML basics
+- Feature X is input, label y is answer to predict
+- Regression predicts number, classification predicts category
+- model.fit learns from old data, model.predict gives prediction on new data
+- First model: LinearRegression, study hours to marks
