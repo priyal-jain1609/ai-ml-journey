@@ -172,8 +172,16 @@ Classification
 - LogisticRegression is a classification model
 - Accuracy: how many predictions are correct
 
-Day 26 - Precision and recall
+Precision and recall
 - Precision: predicted 1 me se sach me kitne 1 the
 - Recall: sach me 1 walo me se model ne kitne pakde
 - Confusion matrix shows all types of mistakes
 - Churn me recall zyada important hai
+
+# Day 6
+
+Data cleaning for ML
+- isnull().sum() counts missing values
+- Number missing fill with median, text missing fill with mode
+- get_dummies one-hot encoding: text to 0/1 columns
+- drop_first=True makes one less column than categories
