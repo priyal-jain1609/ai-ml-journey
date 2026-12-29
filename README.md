@@ -197,3 +197,9 @@ Decision Tree
 - Tree learns questions from data, hours <= 4.5
 - max_depth stops tree from becoming too deep
 - export_text shows tree questions in text
+
+Random Forest
+- Many decision trees vote, majority answer is final
+- Each tree sees slightly different data
+- n_estimators=100 means 100 trees
+- feature_importances_ shows which column matters more
