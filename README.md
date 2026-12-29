@@ -209,3 +209,10 @@ Overfitting
 - Sign: train accuracy high, test accuracy low
 - Deep tree overfits more, max_depth controls it
 - Always check model on test data
+
+
+Data Leakage
+- Data leakage: answer information available to model during training
+- Sign: test accuracy unrealistically high
+- Never keep answer column in input
+- Split first, fit scaler only on train data
