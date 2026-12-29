@@ -203,3 +203,9 @@ Random Forest
 - Each tree sees slightly different data
 - n_estimators=100 means 100 trees
 - feature_importances_ shows which column matters more
+
+Overfitting
+- Overfitting: model memorizes train data, weak on new data
+- Sign: train accuracy high, test accuracy low
+- Deep tree overfits more, max_depth controls it
+- Always check model on test data
