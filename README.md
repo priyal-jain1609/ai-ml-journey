@@ -216,3 +216,9 @@ Data Leakage
 - Sign: test accuracy unrealistically high
 - Never keep answer column in input
 - Split first, fit scaler only on train data
+
+Model Tuning
+- Hyperparameter: setting given before training, like max_depth
+- GridSearchCV tries all settings and picks the best
+- cv=5: cross-validation, check each setting 5 times
+- Tune on train data, test data used once at the end
