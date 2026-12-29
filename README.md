@@ -222,3 +222,10 @@ Model Tuning
 - GridSearchCV tries all settings and picks the best
 - cv=5: cross-validation, check each setting 5 times
 - Tune on train data, test data used once at the end
+
+Statistics Basics
+- Mean: average, outliers pull it
+- Median: middle value, stable with outliers
+- Outlier: value very different from others
+- Standard deviation: how spread out values are
+- Correlation: 1 strong together, 0 no relation, -1 opposite
