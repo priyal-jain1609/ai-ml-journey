@@ -191,3 +191,9 @@ Scaling
 - StandardScaler: values around average, negative means below average
 - MinMaxScaler: values between 0 and 1
 - fit_transform: learn first, then change values
+
+Decision Tree
+- Decision Tree splits data by questions, class at the end
+- Tree learns questions from data, hours <= 4.5
+- max_depth stops tree from becoming too deep
+- export_text shows tree questions in text
