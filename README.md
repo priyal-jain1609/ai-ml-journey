@@ -185,3 +185,9 @@ Data cleaning for ML
 - Number missing fill with median, text missing fill with mode
 - get_dummies one-hot encoding: text to 0/1 columns
 - drop_first=True makes one less column than categories
+
+Scaling
+- Scaling brings all columns to similar range
+- StandardScaler: values around average, negative means below average
+- MinMaxScaler: values between 0 and 1
+- fit_transform: learn first, then change values
